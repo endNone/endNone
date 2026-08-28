@@ -1,25 +1,43 @@
-## 👋 Introduction
+<div align="center">
 
-<!--https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif-->
-<img align='right' src='https://octodex.github.com/images/hula_loop_octodex03.gif' width='200'>
+<img src="./assets/terminal-card.svg" width="100%" alt="Terminal profile card for Wuhan Zhang" />
 
-Hi guys, I'm **Wuhan Zhang** 😄. I am a programming enthusiast, currently pursuing a PhD at **Westlake University** 🎓. I am currently working hard to learn **Python** 🐍, **Rust** 🦀, and **LLM** 📘. I am also a fan of **Musk** 🚀.
+<p>
+  <a href="mailto:wuhan.zhang@outlook.com"><img src="https://img.shields.io/badge/Email-6D4AFF?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/JianYang-Lab"><img src="https://img.shields.io/badge/JianYang%20Lab-181717?style=flat-square&logo=github&logoColor=white" alt="JianYang Lab" /></a>
+  <a href="https://github.com/endNone?tab=followers"><img src="https://img.shields.io/github/followers/endNone?style=flat-square&logo=github&label=Follow&color=181717" alt="GitHub followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=endNone&style=flat-square&color=0EA5E9" alt="Profile views" />
+</p>
 
-## 📫 Contact Me on Social Media
+</div>
 
-[CSDN][-1]  or just ✉️ [Email](mailto:wuhan.zhang@outlook.com) | 💬 [Issue](https://github.com/endNone/endNone/issues/me) Me about everything!
+## `$ git log --stat`
 
-## 💡 Projects with My Work
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=endNone&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=endNone&theme=github" />
+    <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=endNone&theme=github" alt="Wuhan's GitHub profile summary" />
+  </picture>
+</div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=endNone&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=endNone&theme=github" />
+    <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=endNone&theme=github" alt="Wuhan's GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=endNone&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=endNone&theme=github" />
+    <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=endNone&theme=github" alt="Languages by repository" />
+  </picture>
+</div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/endNone/endNone/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/endNone/endNone/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/endNone/endNone/output/github-contribution-grid-snake.svg" />
+</picture>
 
-## 📚 Tech Articles and Talks 
-
-
- 
-## 💻 Open Source Work Stats
-
-
-![endNone's Github stats](https://github-readme-stats.vercel.app/api?username=endNone&show_icons=true)
-
-[-1]: https://blog.csdn.net/zwhszdx?type=blog
+<p align="center"><sub><code>endNone@westlake:~$ thanks_for_visiting</code></sub></p>

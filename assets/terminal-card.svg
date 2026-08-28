@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal profile card for Wuhan Zhang</title>
+  <desc id="desc">An animated terminal introducing Wuhan Zhang, a Ph.D. student at Westlake University.</desc>
+
+  <style>
+    svg {
+      --terminal-bg: #0d1117;
+      --terminal-bar: #161b22;
+      --terminal-border: #30363d;
+      --terminal-text: #e6edf3;
+      --terminal-muted: #8b949e;
+      --terminal-output: #b1bac4;
+      --terminal-green: #7ee787;
+      --terminal-blue: #79c0ff;
+      --terminal-purple: #d2a8ff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+    .background { fill: var(--terminal-bg); stroke: var(--terminal-border); }
+    .titlebar { fill: var(--terminal-bar); }
+    .divider { stroke: var(--terminal-border); }
+    .title-text, .muted { fill: var(--terminal-muted); }
+    .command, .text { fill: var(--terminal-text); }
+    .output { fill: var(--terminal-output); }
+    .prompt { fill: var(--terminal-green); }
+    .path { fill: var(--terminal-blue); }
+    .accent { fill: var(--terminal-purple); }
+    .cursor { animation: blink 1s steps(2, start) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-color-scheme: light) {
+      svg {
+        --terminal-bg: #f6f8fa;
+        --terminal-bar: #eaeef2;
+        --terminal-border: #d0d7de;
+        --terminal-text: #24292f;
+        --terminal-muted: #57606a;
+        --terminal-output: #3b434b;
+        --terminal-green: #1a7f37;
+        --terminal-blue: #0550ae;
+        --terminal-purple: #8250df;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor { animation: none; }
+    }
+  </style>
+
+  <rect class="background" x="1" y="1" width="998" height="518" rx="18" />
+  <path class="titlebar" d="M19 1h962a18 18 0 0 1 18 18v48H1V19A18 18 0 0 1 19 1Z" />
+  <line class="divider" x1="1" y1="67" x2="999" y2="67" />
+
+  <circle cx="31" cy="34" r="7" fill="#ff5f56" />
+  <circle cx="55" cy="34" r="7" fill="#ffbd2e" />
+  <circle cx="79" cy="34" r="7" fill="#27c93f" />
+  <text class="title-text" x="500" y="40" font-size="17" text-anchor="middle">endNone@westlake: ~</text>
+
+  <g class="line line-1" font-size="20">
+    <text x="34" y="112"><tspan class="prompt">endNone@westlake</tspan><tspan class="text">:</tspan><tspan class="path">~</tspan><tspan class="text">$ whoami</tspan></text>
+  </g>
+  <g class="line line-2">
+    <text class="accent" x="54" y="151" font-size="25" font-weight="600">Wuhan Zhang</text>
+    <text class="output" x="54" y="182" font-size="19">Ph.D. Student @ Westlake University · JianYang Lab</text>
+  </g>
+
+  <g class="line line-3" font-size="20">
+    <text x="34" y="231"><tspan class="prompt">endNone@westlake</tspan><tspan class="text">:</tspan><tspan class="path">~</tspan><tspan class="text">$ cat focus.txt</tspan></text>
+  </g>
+  <g class="line line-4">
+    <text class="output" x="54" y="270" font-size="19">LLM systems · Python engineering · reproducible research</text>
+  </g>
+
+  <g class="line line-5" font-size="20">
+    <text x="34" y="319"><tspan class="prompt">endNone@westlake</tspan><tspan class="text">:</tspan><tspan class="path">~</tspan><tspan class="text">$ status</tspan></text>
+  </g>
+  <g class="line line-6">
+    <text class="output" x="54" y="358" font-size="19">Learning deeply. Building useful things. Sharing openly.</text>
+  </g>
+
+  <g class="line line-7" font-size="20">
+    <text x="34" y="407"><tspan class="prompt">endNone@westlake</tspan><tspan class="text">:</tspan><tspan class="path">~</tspan><tspan class="text">$ echo $MISSION</tspan></text>
+  </g>
+  <g class="line line-8">
+    <text class="output" x="54" y="446" font-size="19">Turn ideas into useful open-source tools.</text>
+    <text x="34" y="490" font-size="20"><tspan class="prompt">endNone@westlake</tspan><tspan class="text">:</tspan><tspan class="path">~</tspan><tspan class="text">$ </tspan><tspan class="cursor text">▌</tspan></text>
+  </g>
+</svg>
